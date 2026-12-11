@@ -1,0 +1,51 @@
+group,item,value,unit,basis,status
+anatomy,upper arm length,330,mm,"intact side (own limb)",reference
+anatomy,upper arm diameter,95,mm,"intact side (own limb)",reference
+anatomy,forearm length,265,mm,"intact side, target for the prosthesis",reference
+anatomy,forearm diameter,80,mm,"intact side, cosmetic envelope",reference
+anatomy,wrist diameter,55,mm,"intact side",reference
+socket,inner diameter,68,mm,"Phase 1 socket geometry",from Phase 1
+socket,wall thickness,1.5,mm,"hoop stress / minimum wall",computed
+socket,outer diameter,71,mm,"inner + 2 x wall",computed
+socket,length,150,mm,"residual limb length",from Phase 1
+socket,liner thickness,3,mm,"Phase 1",from Phase 1
+socket,material,PA12 (MJF/SLS printed),,"optimisation",computed
+forearm tube,outer diameter,33,mm,"optimised, wrist diameter minus cover",computed
+forearm tube,wall thickness,1.5,mm,"governed by min wall",computed
+forearm tube,inner diameter,30,mm,"outer - 2 x wall",computed
+forearm tube,length (socket centre to wrist axis),100,mm,"Phase 1 wrist position",check
+forearm tube,material,PA12 (MJF/SLS printed),,"optimisation",computed
+wrist,rotation shaft diameter,5,mm,"static and fatigue sizing",computed
+wrist,rotation shaft length,60,mm,"placeholder",placeholder
+wrist,rotation shaft material,Al 7075-T6,,"optimisation",computed
+wrist,flexion pin diameter,3,mm,"static and fatigue sizing",computed
+wrist,flexion pin span,44,mm,"0.8 x wrist diameter",placeholder
+wrist,flexion pin material,Al 7075-T6,,"optimisation",computed
+wrist,wrist unit length required,32.65,mm,"rotation actuator + flexion actuator + walls",estimate
+wrist,length available distal to socket,115,mm,"intact forearm length - residual limb",estimate
+wrist,rotation range,170,deg,"Phase 1 joint limits",user supplied
+wrist,flexion range,0,deg,"Phase 1 joint limits",user supplied
+actuator: wrist rotation,reduction ratio,118.4,:1,"3 stage(s), motor 1776 rpm",estimate
+actuator: wrist rotation,output torque (peak),0.1525,N*m,"dynamics.m",computed
+actuator: wrist rotation,motor diameter x length,8.0 x 12.1,mm,"torque-density model",estimate
+actuator: wrist rotation,gearbox diameter x length,17.6 x 17.6,mm,"torque-density model",estimate
+actuator: wrist rotation,mount pocket diameter,18.58,mm,"module + clearance",estimate
+actuator: wrist rotation,mount pocket depth,29.65,mm,"motor + gearbox length",estimate
+actuator: wrist rotation,mass,20.45,g,"motor + gearbox model",estimate
+actuator: grip,reduction ratio,123.3,:1,"3 stage(s), motor 2944 rpm",estimate
+actuator: grip,output torque (peak),0.3923,N*m,"dynamics.m",computed
+actuator: grip,motor diameter x length,10.9 x 16.3,mm,"torque-density model",estimate
+actuator: grip,gearbox diameter x length,24.1 x 24.1,mm,"torque-density model",estimate
+actuator: grip,mount pocket diameter,25.09,mm,"module + clearance",estimate
+actuator: grip,mount pocket depth,40.4,mm,"motor + gearbox length",estimate
+actuator: grip,mass,52.26,g,"motor + gearbox model",estimate
+actuator mounting,fastener size,2,mm (M),"placeholder",placeholder
+hand,palm length,105,mm,"hand length - middle finger",computed
+hand,palm breadth,85,mm,"intact side",reference
+hand,palm thickness,38.25,mm,"ratio of breadth",placeholder
+hand,finger length,80,mm,"intact middle finger",reference
+hand,finger width,17,mm,"ratio of breadth",placeholder
+hand,finger link thickness,1.5,mm,"grip force, static + fatigue",computed
+hand,phalanx lengths,36.0 / 24.0 / 20.0,mm,"proportions of the finger",placeholder
+hand,finger material,Al 7075-T6,,"lightest that passes",computed
+hand,grip aperture,100,mm,"requirement",placeholder
